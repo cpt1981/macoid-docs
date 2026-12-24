@@ -1,0 +1,1 @@
+html{color-scheme:light dark;font:17px/1.6 system-ui}body{margin:0}main{max-width:860px;margin:auto;padding:32px}nav{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0}a{color:light-dark(#135caa,#80bdff)}h1{font-size:2rem}h2{font-size:1.15rem;margin-top:1.8rem}p{overflow-wrap:anywhere}footer{margin-top:3rem}.draft{border:1px solid;padding:12px}
